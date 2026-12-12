@@ -1,0 +1,44 @@
+{
+  "collapse-filter": false,
+  "search": "path:记忆",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#同事",
+      "color": {
+        "a": 1,
+        "rgb": 14833484
+      }
+    },
+    {
+      "query": "tag:#业界",
+      "color": {
+        "a": 1,
+        "rgb": 13732370
+      }
+    },
+    {
+      "query": "tag:#观众",
+      "color": {
+        "a": 1,
+        "rgb": 3114697
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -1.5,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 0.5,
+  "collapse-forces": false,
+  "centerStrength": 0.45,
+  "repelStrength": 9,
+  "linkStrength": 0.695378151260504,
+  "linkDistance": 120,
+  "scale": 0.982778022828323,
+  "close": true
+}
